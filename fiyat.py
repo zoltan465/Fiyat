@@ -6,6 +6,7 @@ SITE = "https://www.mismarsanalmarket.com/"
 SAYFALAR = ["", "sut-kahvaltilik", "et-tavuk-balik", "gida-sekerleme",
             "icecek", "deterjan-temizlik", "meyve-sebze", "kagit-kozmetik"]
 FIYAT = re.compile(r"^\d{1,3}(\.\d{3})*,\d{2}")
+KIMLIK = "kisisel-fiyat-takip/1.0"
 
 class Okuyucu(HTMLParser):
     def __init__(self):
@@ -40,27 +41,37 @@ class Okuyucu(HTMLParser):
                 self.sonuc[link] = {"ad": ad, "fiyat": fiyat,
                                     "market": "Mismar", "link": link}
 
-robots = urllib.robotparser.RobotFileParser(SITE + "robots.txt")
-robots.read()
+durum = []
 okuyucu = Okuyucu()
 
-for sayfa in SAYFALAR:
-    url = SITE + sayfa
-    if not robots.can_fetch("*", url):
-        print("İzin yok:", url)
-        continue
-    try:
-        istek = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        html = urllib.request.urlopen(istek, timeout=30).read()
-        okuyucu.urun = None
-        okuyucu.feed(html.decode("utf-8", "replace"))
-        print(url, "toplam ürün:", len(okuyucu.sonuc))
-    except Exception as hata:
-        print(url, "HATA:", hata)
-    time.sleep(3)
+def indir(url):
+    istek = urllib.request.Request(url, headers={"User-Agent": KIMLIK})
+    return urllib.request.urlopen(istek, timeout=30).read().decode("utf-8", "replace")
 
-if not okuyucu.sonuc:
-    raise SystemExit("Hiç ürün bulunamadı")
+try:
+    robots = urllib.robotparser.RobotFileParser()
+    try:
+        robots.parse(indir(SITE + "robots.txt").splitlines())
+    except urllib.error.HTTPError as hata:
+        if hata.code != 404:
+            raise
+        robots.parse([])
+    for sayfa in SAYFALAR:
+        url = SITE + sayfa
+        if not robots.can_fetch(KIMLIK, url):
+            durum.append("izin yok: " + url)
+            continue
+        try:
+            okuyucu.urun = None
+            okuyucu.feed(indir(url))
+            durum.append(url + " toplam: " + str(len(okuyucu.sonuc)))
+        except Exception as hata:
+            durum.append(url + " HATA: " + str(hata))
+        time.sleep(3)
+except Exception as hata:
+    durum.append("robots.txt HATA: " + str(hata))
 
 with open("veri.json", "w", encoding="utf-8") as f:
-    json.dump(list(okuyucu.sonuc.values()), f, ensure_ascii=False, indent=1)
+    json.dump({"durum": durum, "urunler": list(okuyucu.sonuc.values())},
+              f, ensure_ascii=False, indent=1)
+print("\n".join(durum))
