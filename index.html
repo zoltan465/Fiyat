@@ -1,1 +1,51 @@
+<!doctype html>
+<html lang="tr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiyat</title>
+<style>
+body{font-family:sans-serif;margin:16px;background:#fff;color:#111}
+input{width:100%;box-sizing:border-box;font-size:18px;padding:12px}
+a{display:flex;justify-content:space-between;gap:12px;padding:12px 0;
+border-bottom:1px solid #ddd;color:#111;text-decoration:none}
+b{white-space:nowrap}
+small{color:#666}
+</style>
+<input id="ara" type="search" placeholder="Ürün ara (örn. yumurta 30)">
+<p><small id="bilgi">Yükleniyor...</small></p>
+<p><small><a href="https://marketfiyati.org.tr">BİM, A101, ŞOK için Market Fiyatı</a></small></p>
+<div id="liste"></div>
+<script>
+let urunler = [];
+const sade = s => s.toLocaleLowerCase("tr")
+  .replace(/ç/g,"c").replace(/ğ/g,"g").replace(/ı/g,"i")
+  .replace(/ö/g,"o").replace(/ş/g,"s").replace(/ü/g,"u");
 
+function goster(){
+  const kelimeler = sade(ara.value).split(" ").filter(Boolean);
+  liste.textContent = "";
+  if(!kelimeler.length) return;
+  urunler.filter(u => kelimeler.every(k => sade(u.ad).includes(k)))
+    .sort((x,y) => x.fiyat - y.fiyat).slice(0,100)
+    .forEach(u => {
+      const a = document.createElement("a");
+      a.href = u.link;
+      const ad = document.createElement("span");
+      ad.textContent = u.ad + " (" + u.market + ")";
+      const f = document.createElement("b");
+      f.textContent = u.fiyat.toLocaleString("tr",{minimumFractionDigits:2}) + " TL";
+      a.append(ad, f);
+      liste.append(a);
+    });
+}
+
+fetch("https://raw.githubusercontent.com/zoltan465/Fiyat/main/veri.json",{cache:"no-store"})
+  .then(r => r.json())
+  .then(v => {
+    urunler = v.urunler;
+    bilgi.textContent = urunler.length + " ürün";
+    goster();
+  })
+  .catch(() => bilgi.textContent = "Veri alınamadı");
+ara.oninput = goster;
+</script>
