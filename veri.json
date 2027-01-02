@@ -1,13 +1,13 @@
 {
  "durum": [
   "https://www.mismarsanalmarket.com/ toplam: 29",
-  "https://www.mismarsanalmarket.com/sut-kahvaltilik toplam: 492",
-  "https://www.mismarsanalmarket.com/et-tavuk-balik toplam: 573",
-  "https://www.mismarsanalmarket.com/gida-sekerleme toplam: 1323",
-  "https://www.mismarsanalmarket.com/icecek toplam: 1771",
-  "https://www.mismarsanalmarket.com/deterjan-temizlik toplam: 2231",
-  "https://www.mismarsanalmarket.com/meyve-sebze toplam: 2306",
-  "https://www.mismarsanalmarket.com/kagit-kozmetik toplam: 3027"
+  "https://www.mismarsanalmarket.com/sut-kahvaltilik toplam: 485",
+  "https://www.mismarsanalmarket.com/et-tavuk-balik toplam: 566",
+  "https://www.mismarsanalmarket.com/gida-sekerleme toplam: 1316",
+  "https://www.mismarsanalmarket.com/icecek toplam: 1760",
+  "https://www.mismarsanalmarket.com/deterjan-temizlik toplam: 2216",
+  "https://www.mismarsanalmarket.com/meyve-sebze toplam: 2291",
+  "https://www.mismarsanalmarket.com/kagit-kozmetik toplam: 3022"
  ],
  "urunler": [
   {
@@ -263,12 +263,6 @@
    "link": "https://www.mismarsanalmarket.com/gungor-siyah-zeytin-premium-kg-181-200-klb"
   },
   {
-   "ad": "ALTINKILIC KEFIR ORMAN MEYVELI 1000 ML",
-   "fiyat": 139.0,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/altinkilic-kefir-orman-meyveli-1000-ml"
-  },
-  {
    "ad": "TUNA %1,5 YAGLI SUZME YOGURT 1750 GR",
    "fiyat": 209.0,
    "market": "Mismar",
@@ -359,6 +353,24 @@
    "link": "https://www.mismarsanalmarket.com/arslan-manda-bakrac-yogurt-1000-gr"
   },
   {
+   "ad": "ARSLAN MANDA COMLEK YOGURT 800 GR",
+   "fiyat": 259.0,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/arslan-manda-comlek-yogurt-800-gr"
+  },
+  {
+   "ad": "ARSLAN MASKOT KARA MAYA AYRAN 200 ML",
+   "fiyat": 29.9,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/arslan-maskot-kara-maya-ayran-200-ml"
+  },
+  {
+   "ad": "ARSLAN AYRAN 1 LT",
+   "fiyat": 56.9,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/arslan-ayran-1-lt"
+  },
+  {
    "ad": "M.BIRLIK SALAMURA KOKTEYL YESIL ZEYTIN 850 GR (141-180 KLB)",
    "fiyat": 295.0,
    "market": "Mismar",
@@ -375,12 +387,6 @@
    "fiyat": 219.0,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/narlitepe-tam-yagli-eritme-peynir-500-gr"
-  },
-  {
-   "ad": "PINAR SUT COCUK DEVAM 1 LT",
-   "fiyat": 89.9,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/pinar-sut-cocuk-devam-1-lt"
   },
   {
    "ad": "KAANLAR AZ TUZLU SIYAH ZEYTIN 800 GR",
@@ -435,12 +441,6 @@
    "fiyat": 159.0,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/torku-suzme-yogurt-800-gr-kova"
-  },
-  {
-   "ad": "SUTAS BUBBLE MIX 140 GR CILEKLI",
-   "fiyat": 49.0,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/sutas-bubble-mix-140-gr-cilekli"
   },
   {
    "ad": "SUTAS BUBBLE MIX 140 GR ORMAN MEYVELI",
@@ -689,6 +689,12 @@
    "link": "https://www.mismarsanalmarket.com/torku-uzum-pekmezi-750-gr-cam"
   },
   {
+   "ad": "TUNA TAM YAGLI TAVA YOGURT 1750 GR",
+   "fiyat": 199.0,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/tuna-tam-yagli-yogurt-1750-gr"
+  },
+  {
    "ad": "KAANLAR CIZOLI YESIL ZEYTIN 400 GR",
    "fiyat": 129.0,
    "market": "Mismar",
@@ -699,12 +705,6 @@
    "fiyat": 129.0,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/kaanlar-biberoli-yesil-zeytin-400-gr"
-  },
-  {
-   "ad": "CEBEL SUZME YOGURT 2000 GR KOVA",
-   "fiyat": 348.8,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/cebel-suzme-yogurt-2000-gr-kova"
   },
   {
    "ad": "CEBEL IZGARA YESIL ZEYTIN 350 GR 181-200 KLB",
@@ -881,12 +881,6 @@
    "link": "https://www.mismarsanalmarket.com/sutas-cilekli-sut-6-x180-ml"
   },
   {
-   "ad": "SUTAS YOGUN KIVAMLI SUZME YOGURT 900 GR KOVA",
-   "fiyat": 164.9,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/sutas-yogun-kivamli-suzme-yogurt-900-gr-kova"
-  },
-  {
    "ad": "SUTAS %2,5 YAGLI SUT 6 X180 ML",
    "fiyat": 79.8,
    "market": "Mismar",
@@ -936,7 +930,7 @@
   },
   {
    "ad": "KALAYCIOGLU BEYAZ TAHIN 800 GR",
-   "fiyat": 149.9,
+   "fiyat": 128.8,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/kalaycioglu-beyaz-tahin-800-gr"
   },
@@ -969,12 +963,6 @@
    "fiyat": 24.9,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/enka-tam-yagli-yogurt-150-gr"
-  },
-  {
-   "ad": "EKER AYRAN 1,5 LT",
-   "fiyat": 114.9,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/eker-ayran-1-5-lt"
   },
   {
    "ad": "BADE YAPRAKCI ERITME PEYNIR KG",
@@ -1029,18 +1017,6 @@
    "fiyat": 74.9,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/sutas-meyveli-yog-cilekli-475-gr"
-  },
-  {
-   "ad": "DANONE EGLENCELI YOGURT 90 GR CILEKLI",
-   "fiyat": 34.9,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/danino-eglenceli-yogurt-90-gr-cilekli"
-  },
-  {
-   "ad": "ICIM DOGAL YOGURT 150 GR",
-   "fiyat": 15.9,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/icim-dogal-yogurt-150-gr"
   },
   {
    "ad": "BALDAGI SUZME CICEK BAL 1 KG PET",
@@ -1115,16 +1091,16 @@
    "link": "https://www.mismarsanalmarket.com/torku-t-y-dogal-yogurt-900-gr-kase"
   },
   {
+   "ad": "SUTAS SUT 1 LT LAKTOZSUZ",
+   "fiyat": 64.9,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/sutas-sut-1-lt-laktozsuz"
+  },
+  {
    "ad": "GESAS HELVA 80 GR VANILYALI",
    "fiyat": 19.9,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/gesas-helva-80-gr-vanilyali"
-  },
-  {
-   "ad": "DANINO ORMAN MEYVELI 6X35 GR",
-   "fiyat": 59.9,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/danino-orman-meyveli-6x35-gr"
   },
   {
    "ad": "BALDAGI PETEKLI BAL 400 GR",
@@ -1254,7 +1230,7 @@
   },
   {
    "ad": "KALAYCIOGLU KEPEKLI TAHIN 800 GR",
-   "fiyat": 149.9,
+   "fiyat": 128.8,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/kalaycioglu-kepekli-tahin-800-gr"
   },
@@ -1457,6 +1433,18 @@
    "link": "https://www.mismarsanalmarket.com/cebel-suzme-peynir-450-gr"
   },
   {
+   "ad": "OVA LOR PEYNIRI 1000 GR",
+   "fiyat": 199.0,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/ova-lor-peyniri-1000-gr"
+  },
+  {
+   "ad": "OVA T.YAGLI YOGURT 2000 GR",
+   "fiyat": 199.0,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/ova-t-yagli-yogurt-2000-gr"
+  },
+  {
    "ad": "BOLVADIN NATURAKOY GEZEN TAVUK YUM.30 LU",
    "fiyat": 259.0,
    "market": "Mismar",
@@ -1517,16 +1505,16 @@
    "link": "https://www.mismarsanalmarket.com/icim-kefir-cilekli-1-lt"
   },
   {
-   "ad": "ICIM KEFIR ORMAN MEYV.1 LT",
-   "fiyat": 134.9,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/icim-kefir-orman-meyv-1-lt"
-  },
-  {
    "ad": "ICIM SIVI KREMA Y.YAGLI 200 ML",
    "fiyat": 54.9,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/icim-sivi-krema-y-yagli-200-ml"
+  },
+  {
+   "ad": "ELIF SUT Y.YAGLI YOGURT 1750 GR",
+   "fiyat": 134.9,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/elif-sut-yagli-yogurt-1750-gr"
   },
   {
    "ad": "ELIF SUT KAHVALTILIK KREMA 400 GR",
@@ -1767,12 +1755,6 @@
    "fiyat": 199.0,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/sutas-y-yagli-kova-yogurt-3-kg"
-  },
-  {
-   "ad": "KOYUM TOST PEYNIRI 600 GR",
-   "fiyat": 299.0,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/https-www-mismarsanalmarket-com-u-6511-koyum-kasar-peynir-600-gr"
   },
   {
    "ad": "Y.KAYA T.YAGLI INEK BEYAZ PEYNIR 600 GR",
@@ -2033,6 +2015,12 @@
    "link": "https://www.mismarsanalmarket.com/sutas-kasar-peyniri-400-gr"
   },
   {
+   "ad": "SUTAS TEREYAG 225 GR.",
+   "fiyat": 194.9,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/sutas-tereyag-225-gr"
+  },
+  {
    "ad": "SUTAS MINIMIX TROPIK MEYVE 90 GR",
    "fiyat": 24.9,
    "market": "Mismar",
@@ -2127,12 +2115,6 @@
    "fiyat": 94.9,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/pinar-protein-sut-vanilyali-500-ml"
-  },
-  {
-   "ad": "ICIM T.YAGLI BEYAZ PEYNIR 180 GR",
-   "fiyat": 109.0,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/icim-t-yagli-beyaz-peynir-180-gr"
   },
   {
    "ad": "GURSUT T.YAGLI KOY PEYNIRI KG",
@@ -2339,6 +2321,12 @@
    "link": "https://www.mismarsanalmarket.com/teksen-y-kirma-zeytin-180-200-klb"
   },
   {
+   "ad": "SUTAS SUTASKI BEYAZ PEYNIR 500 GR",
+   "fiyat": 179.0,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/sutaski-beyaz-peynir-500-gr"
+  },
+  {
    "ad": "SUTAS SUT 1 LT Y.YAGLI",
    "fiyat": 59.9,
    "market": "Mismar",
@@ -2363,12 +2351,6 @@
    "link": "https://www.mismarsanalmarket.com/sutas-labne-200-gr"
   },
   {
-   "ad": "SUTAS KREMA 200 ML",
-   "fiyat": 79.9,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/sutas-krema-200-ml"
-  },
-  {
    "ad": "SUTAS KAYMAKSIZ YOGURT 500 GR",
    "fiyat": 54.9,
    "market": "Mismar",
@@ -2379,12 +2361,6 @@
    "fiyat": 164.9,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/sutas-kaymaksiz-yogurt-2000-gr"
-  },
-  {
-   "ad": "SUTAS KAYMAKLI YOGURT 1750 GR",
-   "fiyat": 164.9,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/sutas-kaymakli-yogurt-1750-gr"
   },
   {
    "ad": "SUTAS KAYMAK 180 GR",
@@ -2531,22 +2507,10 @@
    "link": "https://www.mismarsanalmarket.com/torku-bardak-ayran-175-ml"
   },
   {
-   "ad": "TORKU AYRAN 1 LT SİSE",
-   "fiyat": 56.9,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/torku-ayran-1-lt-sise"
-  },
-  {
    "ad": "OZDE YUFKA 900 GR ELDE ACMA.",
    "fiyat": 189.0,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/ozde-yufka-900-gr-elde-acma"
-  },
-  {
-   "ad": "OZDE YUFKA 700 GR SU BOREKLIK ELDE ACMA",
-   "fiyat": 209.0,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/ozde-yufka-700-gr-su-boreklik-elde-acma"
   },
   {
    "ad": "OZDE YUFKA 600 GR ELDE ACMA",
@@ -2715,12 +2679,6 @@
    "fiyat": 209.0,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/koyum-tereyag-250-gr"
-  },
-  {
-   "ad": "DANINO MUZLU 6X35 GR",
-   "fiyat": 59.9,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/danino-muzlu-6x33-gr"
   },
   {
    "ad": "ENKA YARIM YAGLI YOGURT 1700 GR",
@@ -3069,12 +3027,6 @@
    "fiyat": 329.0,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/torku-cemeni-siyrilmis-pastirma-100-gr"
-  },
-  {
-   "ad": "AYTAC PILIC KOKTEYL SOSIS 400 GR",
-   "fiyat": 119.0,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/aytac-pilic-kokteyl-sosis-400-gr"
   },
   {
    "ad": "DANET CEMENI SIYRILMIS PASTIRMA 70 GR",
@@ -3443,6 +3395,12 @@
    "link": "https://www.mismarsanalmarket.com/torku-kangal-sucuk-dokme"
   },
   {
+   "ad": "ERPILIC SINITZEL 300 GR",
+   "fiyat": 94.9,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/er-pilic-sinitzel-300-gr"
+  },
+  {
    "ad": "TORKU ACISIZ FERMENTE SUCUK 225 GR",
    "fiyat": 309.0,
    "market": "Mismar",
@@ -3675,6 +3633,12 @@
    "fiyat": 69.8,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/ulker-halley-cikolatali-7-li-210-gr"
+  },
+  {
+   "ad": "BISCOLATA PIA FRAMBUAZ 108 GR",
+   "fiyat": 84.9,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/biscolata-pia-frambuaz-108-gr"
   },
   {
    "ad": "BISCOLATA PIA BROWNIE 108 GR",
@@ -4335,12 +4299,6 @@
    "fiyat": 159.0,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/dokuru-original-kurutulmus-bogurtlen-15-gr"
-  },
-  {
-   "ad": "TORKU RITMO SUTLU CIK. MARS.BISKUVI 12 LI 240 GR",
-   "fiyat": 69.9,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/torku-ritmo-sutlu-cik-mars-biskuvi-12-li-240-gr"
   },
   {
    "ad": "ETI BENIMO KOMBO BISKUVI 84 GR",
@@ -5171,12 +5129,6 @@
    "link": "https://www.mismarsanalmarket.com/gurmelady-saksuka-200-gr"
   },
   {
-   "ad": "GURMELADY AKDENIZ KOKTEYL 150 GR",
-   "fiyat": 104.9,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/gurmelady-akdeniz-kokteyl-150-gr"
-  },
-  {
    "ad": "GURMELADY ATOM 200 GR",
    "fiyat": 109.0,
    "market": "Mismar",
@@ -5741,6 +5693,12 @@
    "link": "https://www.mismarsanalmarket.com/buhara-kavrulmus-susam-50-gr"
   },
   {
+   "ad": "BUHARA PUL BIBER SUPER ACI 180 GR",
+   "fiyat": 199.9,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/buhara-pul-biber-super-aci-180-gr"
+  },
+  {
    "ad": "HASHASCIGIL HASHAS EZMESI 250 GR",
    "fiyat": 74.9,
    "market": "Mismar",
@@ -6063,6 +6021,12 @@
    "fiyat": 59.9,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/u/13851/buhara-inegol-kofte-harci-90-gr"
+  },
+  {
+   "ad": "BUHARA CITIR PANE HARCI 90 GR",
+   "fiyat": 59.9,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/u/13850/buhara-citir-pane-harci-90-gr"
   },
   {
    "ad": "DURU ESMER CIGKOFTELIK BULGUR 2 KG",
@@ -7715,12 +7679,6 @@
    "link": "https://www.mismarsanalmarket.com/cinar-sebzeli-bah-acili-cesni-acili-250-gr"
   },
   {
-   "ad": "CINAR PRATIK CIG KOFTE SETI 420 GR",
-   "fiyat": 59.9,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/cinar-pratik-cig-kofte-seti-420-gr"
-  },
-  {
    "ad": "BUHARA YAPRAK KEKIK 65 GR.",
    "fiyat": 99.9,
    "market": "Mismar",
@@ -9053,12 +9011,6 @@
    "link": "https://www.mismarsanalmarket.com/meysu-karisik-icecek-1-lt"
   },
   {
-   "ad": "MEYSU GUL SERBETI 1 LT CAM",
-   "fiyat": 79.9,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/meysu-gul-serbeti-1-lt"
-  },
-  {
    "ad": "MEYSU SEFTALI NEKTARI 1 LT",
    "fiyat": 64.9,
    "market": "Mismar",
@@ -9108,7 +9060,7 @@
   },
   {
    "ad": "ICIM VISNE SUYU 200 ML 472308",
-   "fiyat": 13.9,
+   "fiyat": 8.9,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/icim-visne-suyu-200-ml-472308-1-adet"
   },
@@ -9275,12 +9227,6 @@
    "link": "https://www.mismarsanalmarket.com/redbull-sugarfree-250-ml"
   },
   {
-   "ad": "KENT FRESHERS GRANUL PORTAKAL 300 GR.",
-   "fiyat": 129.9,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/kent-freshers-granul-portakal-300-gr"
-  },
-  {
    "ad": "KENT FRESHERS GRANUL LIMON 300 GR.",
    "fiyat": 129.9,
    "market": "Mismar",
@@ -9393,12 +9339,6 @@
    "fiyat": 64.9,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/coca-cola-1-lt-pet-1-adet"
-  },
-  {
-   "ad": "MEYSU ANADOLU SERBETI 1 LT CAM",
-   "fiyat": 79.9,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/meysu-anadolu-serbeti-1-lt"
   },
   {
    "ad": "KIZILAY LIMONATA 1 LT",
@@ -9729,12 +9669,6 @@
    "fiyat": 59.9,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/burn-enerji-icecegi-250-ml"
-  },
-  {
-   "ad": "BUHARA DEFNE YAPRAGI 15 GR",
-   "fiyat": 64.9,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/buhara-defne-yapragi-15-gr"
   },
   {
    "ad": "DOGUS BERGAMOT AROMALI 1000 GR",
@@ -10833,12 +10767,6 @@
    "fiyat": 139.0,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/mr-oxy-sivi-deterjan-arap-sabunu-soda-1480-ml-beyazlar-ve-renkliler"
-  },
-  {
-   "ad": "MR.OXY SIVI DET. ARAP SABUNU+SODA 1480 ML BEYAZLAR",
-   "fiyat": 139.0,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/mr-oxy-sivi-deterjan-arap-sabunu-soda-1480-ml-beyazlar"
   },
   {
    "ad": "BINGO SOFT KONS. PREMIUM 1200 ML LOTUS",
@@ -12539,12 +12467,6 @@
    "link": "https://www.mismarsanalmarket.com/marc-camasir-mak-tem-2x250-ml-limonlu"
   },
   {
-   "ad": "OMO MATIK AKTIF FRESH RENKLILER 1,5 KG",
-   "fiyat": 189.0,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/omo-matik-1-5-kg-color-konsant"
-  },
-  {
    "ad": "OMO MATIK AKTIF FRESH BEYAZLAR 1,5 KG",
    "fiyat": 189.0,
    "market": "Mismar",
@@ -12567,12 +12489,6 @@
    "fiyat": 209.0,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/domestos-camasir-suyu-3424-gr-dag-esintisi"
-  },
-  {
-   "ad": "PERWOLL SIVI DET. 2.75 LT CICEK CAZIBESI",
-   "fiyat": 249.0,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/perwoll-sivi-det-2-7-lt-buyuleyici-cicekler"
   },
   {
    "ad": "DOMESTOS CAM.SUYU 750 ML KAR BEYAZI",
@@ -12741,12 +12657,6 @@
    "fiyat": 199.0,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/bingo-yumusatici-5-lt-sensitive"
-  },
-  {
-   "ad": "BINGO SOFT 5 LT LOVELY",
-   "fiyat": 199.0,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/bingo-yumusatici-5-lt-lovely"
   },
   {
    "ad": "BINGO SOFT 5 LT LAVANTA",
@@ -14105,13 +14015,13 @@
    "link": "https://www.mismarsanalmarket.com/derby-tiras-bicagi-banyo-5-1-poset"
   },
   {
-   "ad": "FAIRY SIVI SABUN 400 ML.BODRUM MANDALINA",
+   "ad": "999 FAIRY SIVI SABUN 400 ML.BODRUM MANDALINA",
    "fiyat": 79.9,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/fairy-sivi-sabun-400-ml-bodrum-mandalina"
   },
   {
-   "ad": "FAIRY SIVI SABUN 400 ML.LAVANTA",
+   "ad": "999 FAIRY SIVI SABUN 400 ML.LAVANTA",
    "fiyat": 79.9,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/fairy-sivi-sabun-400-ml-lavanta"
@@ -14423,6 +14333,12 @@
    "link": "https://www.mismarsanalmarket.com/sleepy-yuzey-temizlik-havlusu-100-lu-kiraz-cicegi"
   },
   {
+   "ad": "SMART KURDANLI DIS IPI 40 LI",
+   "fiyat": 39.9,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/smart-kurdanli-dis-ipi-40-li"
+  },
+  {
    "ad": "GLADE CUBUKLU ODA KOKUSU 100 ML PURE SERENITY",
    "fiyat": 299.0,
    "market": "Mismar",
@@ -14601,12 +14517,6 @@
    "fiyat": 89.0,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/cireaseptine-vazelin-150-ml-gullu"
-  },
-  {
-   "ad": "FAMILIA TUV. KAGIDI 40 LI 3 KATLI ULTRA SOFT.",
-   "fiyat": 299.0,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/familia-tuv-kagidi-40-li-3-katli-ultra-soft"
   },
   {
    "ad": "SENSODYNE SAGLIKLI BEYAZLIK 75 ML FIRCA HEDIYELI*",
@@ -14831,6 +14741,12 @@
    "link": "https://www.mismarsanalmarket.com/sleepy-islak-havlu-4x70-eko-paket"
   },
   {
+   "ad": "DERMOKIL PURE CLEAN MICELLAR MAK.TEM. SUYU 400 ML",
+   "fiyat": 169.0,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/dermokil-pure-clean-micellar-mak-tem-suyu-400-ml"
+  },
+  {
    "ad": "DUREX NUDE 8 LI",
    "fiyat": 419.0,
    "market": "Mismar",
@@ -14937,6 +14853,12 @@
    "fiyat": 69.9,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/dalan-sampuan-kepege-karsi-450-ml"
+  },
+  {
+   "ad": "SESU TUY DOKUCU KREM 100 ML ILK ADIM",
+   "fiyat": 239.0,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/sesu-tuy-dokucu-krem-100-ml-ilk-adim"
   },
   {
    "ad": "MABEL MARSEILLE DUS JELI 750 ML SERIN SULAR",
@@ -15351,6 +15273,18 @@
    "fiyat": 109.0,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/jagler-rollon-hero-50-ml"
+  },
+  {
+   "ad": "JAGLER ROLLON ENERJI 50 ML",
+   "fiyat": 109.0,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/jagler-rollon-enerji-50-ml"
+  },
+  {
+   "ad": "JAGLER ROLLON EXTREME 50 ML",
+   "fiyat": 109.0,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/jagler-rollon-extreme-50-ml"
   },
   {
    "ad": "PROSAFE YATAK KORUYUCU ORTU 30 LU",
@@ -16421,12 +16355,6 @@
    "link": "https://www.mismarsanalmarket.com/eti-nar-cicegi-kolonya-400-ml-pet"
   },
   {
-   "ad": "ETI KOLONYA 200 ML.LIMON PET",
-   "fiyat": 119.0,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/eti-limon-kolonya-200-ml-pet"
-  },
-  {
    "ad": "CANPED VUCUT TEMIZLEME HAVLUSU 48 LI",
    "fiyat": 99.9,
    "market": "Mismar",
@@ -16461,12 +16389,6 @@
    "fiyat": 249.0,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/nivea-roll-on-pearl-beauty-50ml-kadin"
-  },
-  {
-   "ad": "NIVEA ROLL ON DOUBLE EFFECT KADIN 50 ML",
-   "fiyat": 249.0,
-   "market": "Mismar",
-   "link": "https://www.mismarsanalmarket.com/nivea-roll-on-double-effect-50ml-kadin"
   },
   {
    "ad": "NIVEA SPREY MOR DÜŞLER 150ML KADIN",
@@ -16529,6 +16451,12 @@
    "link": "https://www.mismarsanalmarket.com/dalan-sivi-el-sabunu-3-6-kg-okyanus"
   },
   {
+   "ad": "AXE DEO DARK TEMPT.BODY SPR.150 ML",
+   "fiyat": 199.0,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/axe-deo-dark-tempt-body-spr-150-ml"
+  },
+  {
    "ad": "AXE DEO AFRICA BODY SPR.150 ML",
    "fiyat": 199.0,
    "market": "Mismar",
@@ -16587,6 +16515,18 @@
    "fiyat": 49.9,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/flodex-dev-kagit-havlu"
+  },
+  {
+   "ad": "AXE DEO BLACK BODY SPR 150 ML",
+   "fiyat": 199.0,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/axe-deo-150-ml-black-body-spray"
+  },
+  {
+   "ad": "AXE DEO APOLLO BDY SPR 150 ML",
+   "fiyat": 199.0,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/axe-deo-150-ml-apollo"
   },
   {
    "ad": "COLGATE DIS FIRCASI ZIGZAG SIYAH",
@@ -16787,6 +16727,12 @@
    "link": "https://www.mismarsanalmarket.com/teno-eko-pecete-200-lu"
   },
   {
+   "ad": "NIVEA SPREY BLACK&WHITE CLEAR 150ML KADIN",
+   "fiyat": 249.0,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/nivea-sprey-black-amp-white-clear-150ml-kadin"
+  },
+  {
    "ad": "SENSODYNE 100 ML FLUORIDE",
    "fiyat": 199.0,
    "market": "Mismar",
@@ -16863,6 +16809,12 @@
    "fiyat": 99.0,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/kiss-love-kondom-12-li"
+  },
+  {
+   "ad": "KISS UZUN GECELER 12 LI",
+   "fiyat": 99.0,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/kiss-long-time-geciktirici-etki"
   },
   {
    "ad": "KISS KLASIK KONDOM 12 LI",
@@ -17663,10 +17615,22 @@
    "link": "https://www.mismarsanalmarket.com/vivet-tuy-dokucu-krem-40-ml"
   },
   {
+   "ad": "VIVET TUY DOKUCU KREM 100 ML",
+   "fiyat": 99.9,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/vivet-tuy-dokucu-krem-100ml"
+  },
+  {
    "ad": "VIVET ROLL-ON SIR AGDA 100 ML.",
    "fiyat": 84.9,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/vivet-roll-on-sir-agda-100-ml"
+  },
+  {
+   "ad": "VIVET ILIK AGDA KLASIK 250 GR",
+   "fiyat": 94.9,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/vivet-ilik-agda-klasik-250-gr"
   },
   {
    "ad": "VEET CLS HAZIR AGDA BANTI 12 LI NORMAL",
@@ -17811,6 +17775,12 @@
    "fiyat": 119.0,
    "market": "Mismar",
    "link": "https://www.mismarsanalmarket.com/nivea-creme-30-ml-ith"
+  },
+  {
+   "ad": "NIVEA CREME 250 ML.TNK",
+   "fiyat": 379.0,
+   "market": "Mismar",
+   "link": "https://www.mismarsanalmarket.com/nivea-creme-250-ml"
   },
   {
    "ad": "NIVEA CREME 150 ML.TNK",
